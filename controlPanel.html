@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cookie&family=Gilda+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lavishly+Yours&family=Leckerli+One&family=Monsieur+La+Doulaise&family=Special+Gothic+Expanded+One&family=Story+Script&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cookie&family=Gilda+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lavishly+Yours&family=Monsieur+La+Doulaise&family=Special+Gothic+Expanded+One&family=Story+Script&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lavishly+Yours&family=Monsieur+La+Doulaise&family=Special+Gothic+Expanded+One&family=Story+Script&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styleCP.css">
+    <title>Control Panel</title>
+</head>
+
+<body>
+    <section class="controlPanelSection">
+        <div class="intro">
+            <h1>
+                Welome to the Control Panel of
+                <span class="logo">GigiVerse</span>
+                store
+            </h1>
+            <p>
+                You can add or update any product you want,
+                you just need to fill this form:
+            </p>
+        </div>
+        <div class="crudInputs">
+            <div class="container">
+                <label for="title">the product's name:</label>
+                <input placeholder="title" name="title" type="text" id="title">
+            </div>
+
+            <div class="container">
+                <label for="price">the product's price:</label>
+                <input type="number" name="price" id="price" placeholder="price">
+            </div>
+
+            <div class="container">
+                <label for="category">the product's category:</label>
+                <select placeholder="category" name="category" type="text" id="category">
+                    <option value="accessoires">accessoires</option>
+                    <option value="clothes">clothes</option>
+                    <option value="hair products">hair products</option>
+                    <option value="make up">make up</option>
+                    <option value="skin care">skin care</option>
+                    <option value="decorations">decorations</option>
+                </select>
+            </div>
+
+            <div class="container">
+                <label for="imageURL">the product's image:</label>
+                <input placeholder="image link" name="imageURL" type="text" id="imageURL">
+            </div>
+
+            <button id="submit">Create</button>
+        </div>
+
+        <table>
+            <tr>
+                <th>id</th>
+                <th>title</th>
+                <th>price</th>
+                <th>category</th>
+                <th></th>
+                <th></th>
+            </tr>
+            <tbody id="tbody">
+            </tbody>
+        </table>
+
+
+        <div class="backToMainPage">
+            <p>click this button if you want to go back to the main page:</p>
+            <button onclick="location.href='./index.html'">Main Page</button>
+        </div>
+    </section>
+
+
+    <script src="./assets/js/scriptCP.js"></script>
+</body>
+
+</html>
